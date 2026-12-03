@@ -1,0 +1,1 @@
+# szenzorok-adatok
